@@ -1,0 +1,26 @@
+# Coaching scaffolding: lives on the NAS only, never pushed to this public repo.
+/CLAUDE.md
+/CLAUDE.local.md
+/STATE.md
+/STATUS.md
+/coach/
+/.claude/
+
+# Data, weights and runs never enter the repo (they live under /mnt/nas/ml/llm-from-scratch/).
+/data/
+/checkpoints/
+/runs/
+*.bin
+*.npy
+*.pt
+*.safetensors
+*.ckpt
+log*.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
